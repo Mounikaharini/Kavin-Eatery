@@ -1,0 +1,210 @@
+<html>
+
+<head>
+    <title>Kavin Eatery</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- menu -->
+    <br>
+    <div class="menu">
+        <ul>
+            <li>Kavin Eatery.</li>
+            <li><a href="#homelink">Home</a></li>
+            <li><a href="#aboutlink">About</a></li>
+            <li><a href="#menulink">Menu</a></li>
+            <li><a href="#orderlink">Order</a></li>
+            <li><a href="#contactlink">Contact</a></li>
+        </ul>
+    </div>
+    <br>
+    <!-- home -->
+    <section id="homelink">
+        <div class="home">
+            <img src="slider1.avif" alt="" width="100%" height="400">
+        </div><br><br>
+    </section>
+    <!-- about -->
+    <section id="aboutlink">
+        <div class="about">
+            <div class="about1">
+                <center>
+                    <h1 class="heading">About Us</h1>
+                    <p>Healthy Snack Brand: "We believe snacks shouldn't be <br>
+                        a compromise.Our 2025 line of plant-based, dye-free treats <br>
+                        is designed to fuel your day without the sugar crash". <br><br>
+
+                        Ethnic Cuisine Blog: "Bringing the corazón (heart) to every <br>
+                        dish. We specialize in authentic Mexican flavors made with <br>
+                        local, sustainable ingredients". <br><br>
+
+                        Meal Prep Startup: "Our mission is simple: high-quality, <br>
+                        chef-prepared meals delivered to your door.We focus on low-carb <br>
+                        and keto options to help you meet your 2025 wellness goals".</p>
+                </center>
+
+            </div>
+            <div class="about2">
+                <img src="about.avif" alt="about image" height="330" width="630">
+            </div>
+        </div>
+    </section>
+    <!-- menu -->
+    <section id="menulink">
+        <br><br>
+        <center>
+            <h1 class="heading">Our Delicious Menu</h1>
+        </center>
+
+        <div class="product">
+            <div class="product1">
+                <img src="img1.jpg" alt="img1">
+            </div>
+            <div class="product1"><img src="img2.webp" alt="img2"></div>
+            <div class="product1"><img src="img3.jpg" alt="img3"></div>
+            <div class="product1"><img src="img4.jpg" alt="img4"></div>
+            <div class="product1"><img src="img5.jpg" alt="img5"></div>
+        </div>
+        <br><br>
+    </section>
+    <!-- order -->
+    <section id="orderlink">
+        <center>
+            <h1 class="heading">Make An Order</h1>
+        </center>
+        <br>
+        <div class="order">
+            <!-- order form -->
+            <div class="form">
+                <h1 class="formheading">ORDER NOW</h1>
+                <form id="contact-form1">
+                    <table>
+                        <tr>
+                            <td><label>NAME </label></td>
+                            <td><input type="text" placeholder="Enter Your Name" id="name" name="name"><br></td>
+                        </tr>
+                        <tr>
+                            <td><label>FOOD </label></td>
+                            <td><input type="text" placeholder="Enter the Food" id="food" name="food"><br></td>
+                        </tr>
+                        <tr>
+                            <td><label>LOCATION </label></td>
+                            <td><input type="text" placeholder="Enter Your Location" id="location" name="location"><br>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label>PHONE NO </label></td>
+                            <td><input type="text" placeholder="Enter Your Phone No" id="phone" name="phone"><br></td>
+                        </tr>
+                    </table>
+                    <center>
+                        <button value="submit">Confirm Order</button>
+                    </center>
+                </form>
+            </div>
+            <!-- feedback form -->
+            <div class="form">
+                <h1 class="formheading">FEEDBACK</h1>
+                <form id="contact-form">
+                    <table>
+                        <tr>
+                            <td><label for="name">NAME </label></td>
+                            <td><input type="text" placeholder="Enter Your Name" id="name" name="name"><br></td>
+                        </tr>
+                        <tr>
+                            <td><label for="feedback">FEEDBACK </label></td>
+                            <td><input type="text" placeholder="Enter the Feedback" id="feedback" name="feedback"><br>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="location">LOCATION </label></td>
+                            <td><input type="text" placeholder="Enter Your Location" id="location" name="location"><br>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><label for="phone">PHONE NO </label></td>
+                            <td><input type="text" placeholder="Enter Your Phone No" id="phone" name="phone"><br></td>
+                        </tr>
+                    </table>
+                    <center>
+                        <button value="submit">DONE</button>
+                    </center>
+                </form>
+
+            </div>
+        </div>
+    </section>
+    <!-- contact -->
+    <section id="contactlink">
+
+
+        <div class="contact-section">
+            <div class="contact-section-box1">
+                <img src="lg.jpg" alt="">
+            </div>
+            <center>
+                <div class="contact-section-box3">
+
+                    <h1 style="font-size: 50px;">KAVIN EATERY</h1>
+                    <h1 style="font-size: 30px;">✉kavineatery@gmail.com</h1>
+
+
+
+                </div>
+            </center>
+            <div class="contact-section-box2">
+                <img src="lg.jpg" alt="">
+            </div>
+        </div>
+
+
+
+
+
+
+
+        <div class="contact">
+            <center>
+                <h5>Conditions of Use & Sale Privacy Notice Interest-Based Ads<br>© 2025-2026, Kavin.com, Inc. or its
+                    affiliates</h5>
+            </center>
+
+        </div>
+    </section>
+
+</body>
+<script>
+    document.getElementById('contact-form').addEventListener('submit', function (event) {
+        event.preventDefault();
+        let name = document.getElementById('name').value;
+        let phone = document.getElementById('phone').value;
+        let feedback = document.getElementById('feedback').value;
+        let location = document.getElementById('location').value;
+
+
+        if (name === '' || phone === '' || feedback === '' || location === '') {
+            alert('Please fill in all fields.');
+        }
+        else {
+            alert('Form submitted successfully!');
+        }
+
+
+    });
+    document.getElementById('contact-form1').addEventListener('submit', function (event) {
+        event.preventDefault();
+        let name = document.getElementById('name').value;
+        let phone = document.getElementById('phone').value;
+        let food = document.getElementById('food').value;
+        let location = document.getElementById('location').value;
+        if (name === '' || phone === '' || food === '' || location === '') {
+            alert('Please fill in all fields.');
+        } else {
+            alert('Form submitted successfully!');
+        }
+    });
+</script>
+
+</html>
